@@ -1,4 +1,4 @@
-![](pictures/asmc-logo.jpg)![](pictures/mss-ccrs-logo.jpg)![](pictures/s2s-logo.jpg)
+![](pictures/asmc-logo.png)![](pictures/mss-ccrs-logo.png)![](pictures/s2s-logo.png)
 # First Workshop on Subseasonal-to-Seasonal Workshop for Southeast Asia (S2S-SEA I)
 ## Singapore, 27 Feb - 3 Mar 2017
 ### Registration
