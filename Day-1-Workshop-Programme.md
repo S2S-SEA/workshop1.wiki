@@ -18,7 +18,8 @@
     * *[Dr. Frederic Vitart](https://www.researchgate.net/profile/Frederic_Vitart)*, European Centre for Medium-Range 
 * **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
 * **0945** Photo-taking
-* **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*  
+* **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*
+
 > **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models used in such providing the seasonal/subseasonal services?
 
 * **1100** TEA BREAK
