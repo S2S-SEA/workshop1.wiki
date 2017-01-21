@@ -5,5 +5,8 @@
 **A0.3** Configuring access to S2S Database on ECMWF  
 
 ### Workshop Programme
-* [Day 1, 27 Feb] (https://github.com/climacode/S2S-SEA-I/wiki/Day-1-Workshop-Programme)
-* [Day 2, 28 Feb] (https://github.com/climacode/S2S-SEA-I/wiki/Day-2-Workshop-Programme)
+* [Day 1, 27 Feb] (Day-1-Workshop-Programme)
+* [Day 2, 28 Feb] (Day-2-Workshop-Programme)
+* [Day 3, 01 Mar] (Day-3-Workshop-Programme)
+* [Day 4, 02 Mar] (Day-4-Workshop-Programme)
+* [Day 5, 03 Mar] (Day-5-Workshop-Programme)
