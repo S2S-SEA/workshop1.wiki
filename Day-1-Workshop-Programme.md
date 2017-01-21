@@ -7,7 +7,7 @@
 * Introduction to subseasonal predictions and predictability
 * Introduction to S2S project and database
 * Setup of participants' laptop
-* NetCDF basics
+* NetCDF & Panoply basics
 
 ##Programme
 * **0830** Registration (Studio II)
@@ -32,5 +32,5 @@
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew)* 
 * **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNGxfUDROTGY1bzQ/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxOGdfVTRxa01ZZDQ/view?usp=sharing) *(Frederic)*
 * **1600** TEA BREAK
-* **1630** PRACTICAL A1.3: Basics of NetCDF and plotting \[Notes\] *(Raizan)*
+* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan)*
 * **1730** END/QUICK DEBRIEF
