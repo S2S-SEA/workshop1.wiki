@@ -1,7 +1,7 @@
 #Mon, 27 Feb
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
-##Objectives:
+##Objectives
 * Get to know each other
 * Objectives of S2S-SEA
 * Introduction to subseasonal predictions and predictability
