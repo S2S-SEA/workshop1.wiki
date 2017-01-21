@@ -16,7 +16,7 @@
   * Opening Remarks from S2S Prediction Project Co-Chairs:
     * *[Dr. Andrew Robertson](http://iri.columbia.edu/contact/staff-directory/andrew-robertson/)*, International Research Institute for Climate & Society (IRI)
     * *[Dr. Frederic Vitart](https://www.researchgate.net/profile/Frederic_Vitart)*, European Centre for Medium-Range 
-* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan Rahmat)*
+* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
 * **0945** Photo-taking
 * **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*  
 > **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models used in such providing the seasonal/subseasonal services?
@@ -29,7 +29,7 @@
 ***
 
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew)* 
-* **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNGxfUDROTGY1bzQ/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxOGdfVTRxa01ZZDQ/view?usp=sharing) (Frederic)
+* **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNGxfUDROTGY1bzQ/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxOGdfVTRxa01ZZDQ/view?usp=sharing) *(Frederic)*
 * **1600** TEA BREAK
 * **1630** PRACTICAL A1.3: Basics of NetCDF and plotting \[Notes\] *(Raizan)*
 * **1730** END/QUICK BRIEF
