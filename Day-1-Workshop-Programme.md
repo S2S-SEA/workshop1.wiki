@@ -19,7 +19,7 @@
 * **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan Rahmat)*
 * **0945** Photo-taking
 * **1000** Country introductions I *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*  
-> Maximum 2-3 slides per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key user requiring seasonal/subseasonal predictions? What are the current methodology/models used in such providing the seasonal/subseasonal services?
+> **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models used in such providing the seasonal/subseasonal services?
  
 * **1100** TEA BREAK 
 * **1130** Country introductions II *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
