@@ -1,5 +1,5 @@
-![](pictures/mss-ccrs-logo.jpg)
-![](pictures/mss-ccrs-logo.png)
+![](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop1/pictures/mss-ccrs-logo.jpg)
+![](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop1/pictures/S2S-logo.png)
 ![](https://raw.githubusercontent.com/wiki/S2S-SEA/workshop1/pictures/asmc-logo.png)
 # First Workshop on Subseasonal-to-Seasonal Workshop for Southeast Asia (S2S-SEA I)
 ## Singapore, 27 Feb - 3 Mar 2017
