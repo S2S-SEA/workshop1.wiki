@@ -1,5 +1,5 @@
 #Mon, 27 Feb
->This is a draft programme, refinements will be made progressively towards the workshop.  
+>This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives:
 * Get to know each other
