@@ -1,3 +1,4 @@
+![](pictures/ccrs-logo.jpg)
 # First Workshop on Subseasonal-to-Seasonal Workshop for Southeast Asia (S2S-SEA I)
 ## Singapore, 27 Feb - 3 Mar 2017
 ### Registration
