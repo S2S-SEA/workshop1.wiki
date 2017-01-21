@@ -25,7 +25,9 @@
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
 * **1230** PRACTICAL A0.2/A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan)*
 * **1300** LUNCH
+
 ***
+
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew)* 
 * **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNGxfUDROTGY1bzQ/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxOGdfVTRxa01ZZDQ/view?usp=sharing) (Frederic)
 * **1600** TEA BREAK
