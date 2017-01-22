@@ -1,5 +1,5 @@
 #Thu, 02 Mar
-##Verification & Applications
+##Verification and applications
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
