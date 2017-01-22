@@ -18,8 +18,8 @@
 > * For the afternoon's practicals, verification examples will be given for a particular month (November), participants will choose any other month for presentation (next day)
 
 * **1330** PRACTICAL A4.3: Verification of ECMWF temperature model data (processing and visualisation) \[Notes\] *(Thea Turkington)*
-  * Using ERAInt temperature reanalysis
+  * Using CORA and MSSS against ERAInt temperature reanalysis
 * **1530** TEA BREAK
 * **1600** PRACTICAL A4.4: Verification of ECMWF rainfall model data (processing and visualisation) \[Notes\] *(Liu Jia)*
-  * Using TRMM rainfall data
+  * Using CORA and MSSS against TRMM rainfall data
 * **1730** END/QUICK DEBRIEF
