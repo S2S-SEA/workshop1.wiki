@@ -1,12 +1,15 @@
 #Tue, 28 Feb
+## Modelling systems and observation data sources
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
-* Get to know each other
-* Objectives of S2S-SEA
+* Understanding Numerical Weather Prediction (NWP) and uncertainty in weather/climate modelling systems
+* Introduction to ensemble prediction systems
+* Observations data sources - potential uses and limitations
+* Python basics (array processing and plotting tools)
 
 ##Programme
-* **0900** Opening ceremony
+* **0900** LECTURE: NWP and uncertainty in modelling systems, ensemble prediction systems [Notes]() (Frederic) 
 * **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
 * **0945** Photo-taking
 
