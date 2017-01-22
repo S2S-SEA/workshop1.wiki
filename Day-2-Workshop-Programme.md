@@ -13,7 +13,6 @@
 * **1030** PRACTICAL A2.2: Introduction to Python \[Notes\] (Thea Turkington)
 * **1100** TEA-BREAK
 * **1130** PRACTICAL A2.2 (continued)
-
 * **1230** LUNCH
 
 ***
