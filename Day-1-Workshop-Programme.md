@@ -23,16 +23,16 @@
 
 > **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models used in such providing the seasonal/subseasonal services?
 
-* **1100** TEA BREAK
+* **1100 TEA BREAK**
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
 * **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan Rahmat)*
-* **1300** LUNCH
+* **1300 LUNCH**
 
 ***
 
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew Robertson)* 
 * **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing) *(Frederic Vitart)*
-* **1600** TEA BREAK
+* **1600 TEA BREAK**
 * **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan Rahmat)*
 * **1730** END/QUICK DEBRIEF
 * **1830** Welcome Dinner
