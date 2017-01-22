@@ -16,7 +16,7 @@
   * Opening Remarks from S2S Prediction Project Co-Chairs:
     * *[Dr. Andrew Robertson](http://iri.columbia.edu/contact/staff-directory/andrew-robertson/)*, International Research Institute for Climate & Society (IRI)
     * *[Dr. Frederic Vitart](https://www.researchgate.net/profile/Frederic_Vitart)*, European Centre for Medium-Range 
-* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
+* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan Rahmat)*
 * **0945** Photo-taking
 * **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*
 
@@ -24,15 +24,15 @@
 
 * **1100** TEA BREAK
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
-* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan)*
+* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan Rahmat)*
 * **1300** LUNCH
 
 ***
 
-* **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew)* 
-* **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing) *(Frederic)*
+* **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew Robertson)* 
+* **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing) *(Frederic Vitart)*
 * **1600** TEA BREAK
-* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan)*
+* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan Rahmat)*
 * **1730** END/QUICK DEBRIEF
 * **1830** Welcome Dinner
   * Assemble at hotel lobby 
