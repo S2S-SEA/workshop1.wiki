@@ -9,7 +9,7 @@
 * Python basics (array processing and plotting tools)
 
 ##Programme
-* **0900** LECTURE: NWP and uncertainty in modelling systems, ensemble prediction systems [Notes]() (Frederic) 
+* **0900** LECTURE A2.1: S2S model initialization and ensemble generation [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNUV1Sm5jQVczZU0/view?usp=sharing) *(Frederic Vitart)* 
 * **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
 * **0945** Photo-taking
 
