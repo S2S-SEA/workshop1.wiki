@@ -1,21 +1,25 @@
 #Thu, 02 Mar
+##Verification & Applications
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
-* Get to know each other
-* Objectives of S2S-SEA
+* Applications of S2S and tailoring of products
+* Purpose of verification and verification techniques (more emphasis on deterministic verification scores)
 
 ##Programme
-* **0900** Opening ceremony
-* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
-* **0945** Photo-taking
-
-* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan)*
-* **1300** LUNCH
+* **0900** LECTURE A4.1: S2S applications, GFCS, and tailoring [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRmM5cEdyOXpyeW8/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxSVg2LXNDb0dhbkE/view?usp=sharing) *(Andrew robertson)* 
+* **1030** LECTURE A4.2: Verification techniques (CORA and MSSS) [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxYWdZQUl0OFl3UEE/view?usp=sharing) *(Frederic Vitart)*
+* **1100** TEA-BREAK
+* **1130** LECTURE A4.2: Verification techniques (CORA and MSSS) - continued
+* **1230** LUNCH
 
 ***
 
-* **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew)* 
-* **1600** TEA BREAK
-* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan)*
+> * For the afternoon's practicals, verification examples will be given for a particular month (November), participants will choose any other month for presentation (next day)
+
+* **1330** PRACTICAL A4.3: Verification of ECMWF temperature model data (processing and visualisation) \[Notes\] *(Thea Turkington)*
+  * Using ERAInt temperature reanalysis
+* **1530** TEA BREAK
+* **1600** PRACTICAL A4.4: Verification of ECMWF rainfall model data (processing and visualisation) \[Notes\] *(Liu Jia)*
+  * Using TRMM rainfall data
 * **1730** END/QUICK DEBRIEF
