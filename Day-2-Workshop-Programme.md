@@ -18,8 +18,8 @@
 ***
 
 * **1330** LECTURE A2.3: Analysis & Reanalysis Datasets - ERAInt [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVlJvTmVkWElEc3c/view?usp=sharing) *(Frederic Vitart)*
-* **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python 
+* **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python \[Notes\] *(Thea Turkington)* 
 * **1530** TEA BREAK
 * **1600** LECTURE A2.5: Observation data sources from IRI - TRMM [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVm9LN1JWbmZJU28/view?usp=sharing) *(Andrew Robertson)*
-* **1700** PRACTICAL A2.6: Download, process, and visualise TRMM in Python \[Notes\] (Liu Jia)
+* **1700** PRACTICAL A2.6: Download, process, and visualise TRMM in Python \[Notes\] *(Liu Jia)*
 * **1800** END/QUICK DEBRIEF
