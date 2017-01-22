@@ -10,9 +10,9 @@
 
 ##Programme
 * **0900** LECTURE A2.1: S2S model initialization and ensemble generation [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNUV1Sm5jQVczZU0/view?usp=sharing) *(Frederic Vitart)* 
-* **1030** PRACTICAL A2.2: Introduction to Python \[Notes\] (Thea Turkington)
+* **1030** PRACTICAL A2.2: Introduction to Python \[Notes\] *(Thea Turkington)*
 * **1100** TEA-BREAK
-* **1130** PRACTICAL A2.2 (continued)
+* **1130** PRACTICAL A2.2: Introduction to Python - continued
 * **1230** LUNCH
 
 ***
