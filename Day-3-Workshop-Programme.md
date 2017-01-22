@@ -9,17 +9,15 @@
 
 ##Programme
 * **0900** LECTURE A3.1: Accessing and Downloading S2S using ECMWF MARS [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxeXp5SnUzVGRUcXM/view?usp=sharing) *(Frederic Vitart)* 
-* **1030** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature) \[Notes\] *(Raizan Rahmat, Frederic Vitart)*
+* **1030** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature and rainfall) \[Notes\] *(Raizan Rahmat, Frederic Vitart)*
 * **1100** TEA-BREAK
-* **1130** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature) - continued
-* **1200** PRACTICAL A3.3: Download, process and visualise ECMWF S2S database (rainfall) \[Notes\] *(Raizan Rahmat, Frederic Vitart)*
+* **1130** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature and rainfall) - continued
 * **1300** LUNCH
 
 ***
 
-* **1400** LECTURE A2.3: Analysis & Reanalysis Datasets - ERAInt [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVlJvTmVkWElEc3c/view?usp=sharing) *(Frederic Vitart)*
-* **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python \[Notes\] *(Thea Turkington)* 
-* **1530** TEA BREAK
-* **1600** LECTURE A2.5: Observation data sources from IRI - TRMM [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVm9LN1JWbmZJU28/view?usp=sharing) *(Andrew Robertson)*
-* **1700** PRACTICAL A2.6: Download, process, and visualise TRMM in Python \[Notes\] *(Liu Jia)*
-* **1800** END/QUICK DEBRIEF
+* **1400** LECTURE A3.3: Accessing and Downloading S2S model data from IRIDL [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWDd5aUdZdDYwZGs/view?usp=sharing) *(Andrew Robertson)*
+* **1430** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL \[Notes\] *(Andrew Robertson)* 
+* **1600** TEA BREAK
+* **1630** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL \[Notes\] - continued
+* **1730** END/QUICK DEBRIEF
