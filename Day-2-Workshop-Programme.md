@@ -3,17 +3,17 @@
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
-* Understanding Numerical Weather Prediction (NWP) and uncertainty in weather/climate modelling systems
+* S2S modelling systems, initialisation and uncertainty
 * Introduction to ensemble prediction systems
 * Observations data sources - potential uses and limitations
 * Python basics (array processing and plotting tools)
 
 ##Programme
 * **0900** LECTURE A2.1: S2S model initialization and ensemble generation [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNUV1Sm5jQVczZU0/view?usp=sharing) *(Frederic Vitart)* 
-* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
-* **0945** Photo-taking
+* **1030** PRACTICAL A2.2: Introduction to Python \[Notes\](Thea Turkington)
+* **1100** TEA-BREAK
+* **1130** PRACTICAL A2.2 (continued)
 
-* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan)*
 * **1300** LUNCH
 
 ***
