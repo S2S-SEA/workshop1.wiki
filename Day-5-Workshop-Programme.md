@@ -1,4 +1,5 @@
 #Fri, 03 Mar
+##Discussions, preparation and presentation
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
