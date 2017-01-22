@@ -1,4 +1,5 @@
 #Mon, 27 Feb
+##Introduction and setup
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
