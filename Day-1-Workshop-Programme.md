@@ -34,3 +34,5 @@
 * **1600** TEA BREAK
 * **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan)*
 * **1730** END/QUICK DEBRIEF
+* **1830** Welcome Dinner
+  * Assemble at hotel lobby 
