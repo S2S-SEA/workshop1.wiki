@@ -3,20 +3,21 @@
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
-* Get to know each other
-* Objectives of S2S-SEA
+* Discussions and feedback on S2S-SEA
+* Presentations by individual countries on their selected month(s)
+* Technical discussions and wrap-up
 
 ##Programme
-* **0900** Opening ceremony
-* **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan)*
-* **0945** Photo-taking
-
-* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan)*
+* **0900** Open Q&A and setting directions for future workshops under S2S-SEA *(Raizan Rahmat)*
+* **1000** Preparation time for afternoon's presentations *(all participants)*
+* **1100** TEA-BREAK
+* **1000** Preparation time for afternoon's presentations *(all participants)*
 * **1300** LUNCH
 
 ***
 
-* **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew)* 
-* **1600** TEA BREAK
-* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan)*
-* **1730** END/QUICK DEBRIEF
+* **1400** Country 15-min presentations *(Brunei, Cambodia, Indonesia, Lao PDR, Malaysia, and Myanmar)* 
+* **1530** TEA BREAK
+* **1600** Country 15-min presentation *(Philippines, Singapore, Thailand, and Vietnam)*
+* **1700** Feedback & Closing
+* **1730** END
