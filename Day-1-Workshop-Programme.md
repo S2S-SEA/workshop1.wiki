@@ -11,6 +11,7 @@
 * NetCDF & Panoply basics
 
 ##Programme
+###AM
 * **0830** Registration (Studio II)
 * **0900** Opening ceremony
   * Welcome address by *Director General, MSS*
@@ -30,7 +31,7 @@
 * **1300 LUNCH**
 
 ***
-
+###PM
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing)  
 * **1500** LECTURE A1.2: Introduction to S2S Project and Database *(Frederic Vitart)*
