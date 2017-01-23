@@ -7,6 +7,7 @@
 * Purpose of verification and verification techniques (more emphasis on deterministic verification scores)
 
 ##Programme
+###AM
 * **0900** LECTURE A4.1: S2S applications, GFCS, and tailoring *(Andrew robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRmM5cEdyOXpyeW8/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxSVg2LXNDb0dhbkE/view?usp=sharing)  
 * **1030** LECTURE A4.2: Verification techniques (CORA and MSSS) *(Frederic Vitart)*
@@ -19,6 +20,7 @@
 
 > * For the afternoon's practicals, verification examples will be given for a particular month (November), participants will choose other months for presentation next day.
 
+###PM
 * **1330** PRACTICAL A4.3: Verification of ECMWF temperature model data (processing and visualisation) *(Thea Turkington)*
   * Using CORA and MSSS against ERAInt temperature reanalysis
   * Notes, Codes
