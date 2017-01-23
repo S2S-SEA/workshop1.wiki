@@ -37,7 +37,7 @@
   *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing)
 * **1600 TEA BREAK**
 * **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting *(Raizan Rahmat)*
-  * \[Notes\] 
+  * Notes, Codes 
 * **1730** END/QUICK DEBRIEF
 * **1830** Welcome Dinner
   * Assemble at hotel lobby 
