@@ -25,15 +25,19 @@
 
 * **1100 TEA BREAK**
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
-* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data) [Notes 2](../A0.2-Setting-shared-folder-to-data) *(Raizan Rahmat)*
+* **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops *(Raizan Rahmat)*
+  * [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data), [Notes 2](../A0.2-Setting-shared-folder-to-data) 
 * **1300 LUNCH**
 
 ***
 
-* **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing) *(Andrew Robertson)* 
-* **1500** LECTURE A1.2: Introduction to S2S Project and Database [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing) *(Frederic Vitart)*
+* **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability *(Andrew Robertson)*
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing)  
+* **1500** LECTURE A1.2: Introduction to S2S Project and Database *(Frederic Vitart)*
+  *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing)
 * **1600 TEA BREAK**
-* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting \[Notes\] *(Raizan Rahmat)*
+* **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting *(Raizan Rahmat)*
+  * \[Notes\] 
 * **1730** END/QUICK DEBRIEF
 * **1830** Welcome Dinner
   * Assemble at hotel lobby 
