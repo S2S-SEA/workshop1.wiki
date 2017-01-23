@@ -17,10 +17,9 @@
 * **1230 LUNCH**
 
 ***
-
+###PM
 > * For the afternoon's practicals, verification examples will be given for a particular month (November), participants will choose other months for presentation next day.
 
-###PM
 * **1330** PRACTICAL A4.3: Verification of ECMWF temperature model data (processing and visualisation) *(Thea Turkington)*
   * Using CORA and MSSS against ERAInt temperature reanalysis
   * Notes, Codes
