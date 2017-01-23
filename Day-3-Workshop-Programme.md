@@ -7,16 +7,20 @@
 * Accessing S2S model data from IRI Data Library (accessing, downloading and vidualising ECMWF data)[RR3]
 
 ##Programme
-* **0900** LECTURE A3.1: Accessing and Downloading S2S using ECMWF MARS [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxeXp5SnUzVGRUcXM/view?usp=sharing) *(Frederic Vitart)* 
-* **1030** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature and rainfall) \[Notes\] *(Raizan Rahmat, Frederic Vitart)*
+* **0900** LECTURE A3.1: Accessing and Downloading S2S using ECMWF MARS *(Frederic Vitart)*
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxeXp5SnUzVGRUcXM/view?usp=sharing)  
+* **1030** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature and rainfall) *(Raizan Rahmat, Frederic Vitart)*
+  * Notes
 * **1100 TEA BREAK**
 * **1130** PRACTICAL A3.2: Download, process and visualise ECMWF S2S database (temperature and rainfall) - continued
 * **1300 LUNCH**
 
 ***
 
-* **1400** LECTURE A3.3: Accessing and Downloading S2S model data from IRIDL [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWDd5aUdZdDYwZGs/view?usp=sharing) *(Andrew Robertson)*
-* **1430** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL \[Notes\] *(Andrew Robertson)* 
+* **1400** LECTURE A3.3: Accessing and Downloading S2S model data from IRIDL *(Andrew Robertson)*
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWDd5aUdZdDYwZGs/view?usp=sharing) 
+* **1430** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL *(Andrew Robertson)*
+  * Notes 
 * **1600 TEA BREAK**
 * **1630** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL - continued
 * **1730** END/QUICK DEBRIEF
