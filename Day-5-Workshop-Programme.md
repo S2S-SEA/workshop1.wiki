@@ -12,7 +12,7 @@
 * **0900** Open Q&A and setting directions for future workshops under S2S-SEA *(Raizan Rahmat)*
 * **1000** Preparation time for afternoon's presentations *(all participants)*
 * **1100 TEA BREAK**
-* **1000** Preparation time for afternoon's presentations *(all participants)*
+* **1130** Preparation time for afternoon's presentations *(all participants)*
 * **1300 LUNCH**
 
 ***
