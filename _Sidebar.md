@@ -13,5 +13,5 @@
 
 ### Resources
 * Presentations on Google Drive
-* Python tutorial basics
+* [Python tutorial basics] (https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box] (https://www.virtualbox.org/)
