@@ -24,4 +24,4 @@
   * Notes, Codes
 * **1600 TEA BREAK**
 * **1630** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL - continued
-* **1730** END/QUICK DEBRIEF
+* **1800** END/QUICK DEBRIEF
