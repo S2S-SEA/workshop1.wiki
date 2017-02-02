@@ -3,8 +3,8 @@
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
-* More in-depth on ECMWF S2S Database (accessing, downloading and visualising ECMWF data)
-* Accessing S2S model data from IRI Data Library (accessing, downloading and vidualising ECMWF data)[RR3]
+* In-depth on ECMWF S2S Database (accessing, downloading and visualising ECMWF data)
+* Accessing S2S model data from IRI Data Library (accessing, downloading and vidualising ECMWF data)
 
 ##Programme
 ###AM
