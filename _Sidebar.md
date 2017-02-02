@@ -11,4 +11,7 @@
 * [Day 4, 02 Mar] (Day-4-Workshop-Programme)
 * [Day 5, 03 Mar] (Day-5-Workshop-Programme)
 
-### [Useful links] (Useful-links)
+### Resources
+* Presentations on Google Drive
+* Python tutorial basics
+* [Oracle VM Virtual box] (https://www.virtualbox.org/)
