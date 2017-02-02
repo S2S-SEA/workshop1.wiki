@@ -1,10 +1,10 @@
 #Fri, 03 Mar
-##Discussions, preparation and presentation
+##Discussions, preparation and presentations
 >This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
 * Discussions and feedback on S2S-SEA
-* Presentations by individual countries on their selected month(s)
+* Presentations by groups on their selected month(s)
 * Technical discussions and wrap-up
 
 ##Programme
@@ -26,8 +26,8 @@
 
 ***
 ###PM
-* **1400** Country 15-min presentations *(Groups A-D)* 
+* **1400** Group 15-min presentations *(Groups A-E)* 
 * **1530 TEA BREAK**
-* **1600** Country 15-min presentation *(Groups E-H)*
+* **1600** Group 15-min presentations *(Groups F-H)*
 * **1700** Feedback & Closing
 * **1730** END
