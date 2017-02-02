@@ -18,10 +18,10 @@
 
 ***
 ###PM
-* **1400** LECTURE A3.3: Accessing and Downloading S2S model data from IRIDL *(Andrew Robertson)*
+* **1400** GUEST LECTURE: **MJO topic to-be-confirmed** *(Dr. Koh Tieh Yong, [UniSIM](http://isotope.unisim.edu.sg/stade/tykoh/) & [WGNE MJO Task Force](http://www.wmo.int/pages/prog/arep/wwrp/new/MJO_Task_Force_index.html))*
+* **1500** LECTURE A3.3: Accessing and Downloading S2S model data from IRIDL *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWDd5aUdZdDYwZGs/view?usp=sharing) 
-* **1430** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL *(Andrew Robertson)*
-  * Notes, Codes
 * **1600 TEA BREAK**
-* **1630** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL - continued
+* **1630** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL *(Andrew Robertson)*
+  * Notes, Codes
 * **1800** END/QUICK DEBRIEF
