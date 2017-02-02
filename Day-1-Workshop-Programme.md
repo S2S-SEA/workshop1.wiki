@@ -41,4 +41,4 @@
   * Notes, Codes 
 * **1730** END/QUICK DEBRIEF
 * **1830** Welcome Dinner
-  * Assemble at hotel lobby 
+  * Assemble at hotel lobby for bus pick-up
