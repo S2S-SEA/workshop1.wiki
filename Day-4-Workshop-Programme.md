@@ -27,4 +27,4 @@
 * **1600** PRACTICAL A4.4: Verification of ECMWF rainfall model data (processing and visualisation) *(Liu Jia)*
   * Using CORA and MSSS against TRMM rainfall data
   * Notes, Codes
-* **1730** END/QUICK DEBRIEF
+* **1800** END/QUICK DEBRIEF
