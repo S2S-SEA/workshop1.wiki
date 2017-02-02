@@ -17,17 +17,17 @@
   * Welcome address by *Director General, MSS*
   * Opening Remarks from S2S Prediction Project Co-Chairs:
     * *[Dr. Andrew Robertson](http://iri.columbia.edu/contact/staff-directory/andrew-robertson/)*, International Research Institute for Climate & Society (IRI)
-    * *[Dr. Frederic Vitart](https://www.researchgate.net/profile/Frederic_Vitart)*, European Centre for Medium-Range 
+    * *[Dr. Frederic Vitart](https://www.researchgate.net/profile/Frederic_Vitart)*, European Centre for Medium-Range Weather Forecasts 
 * **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan Rahmat)*
 * **0945** Photo-taking
 * **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*
 
-> **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models used in such providing the seasonal/subseasonal services?
+> **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models in providing such seasonal/subseasonal services?
 
 * **1100 TEA BREAK**
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
 * **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops *(Raizan Rahmat)*
-  * [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data), [Notes 2](../A0.2-Setting-shared-folder-to-data) 
+  * [Notes 1](../A0.1-Installing-tools-for-processing-S2S-data), [Notes 2](../A0.2-Setting-shared-folder-to-data), [Notes 3](../A0.3-Configuring-access-to-S2S)  
 * **1300 LUNCH**
 
 ***
