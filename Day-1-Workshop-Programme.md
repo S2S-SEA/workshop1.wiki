@@ -22,7 +22,7 @@
 * **0945** Photo-taking
 * **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*
 
-> **Maximum 2-3 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models in providing such seasonal/subseasonal services?
+> **Recommended 3-4 slides (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models in providing such seasonal/subseasonal services?
 
 * **1100 TEA BREAK**
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
