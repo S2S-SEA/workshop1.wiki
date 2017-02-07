@@ -12,7 +12,7 @@
 
 ##Programme
 ###AM
-* **0830** Registration (Studio 2)
+* **0830** Registration (Studio 2, Lobby Level)
 * **0900** Opening ceremony
   * Welcome address by *Director General, MSS*
   * Opening Remarks from S2S Prediction Project Co-Chairs:
