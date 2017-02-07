@@ -4,6 +4,13 @@
 
 # First Workshop on Subseasonal-to-Seasonal Workshop for Southeast Asia (S2S-SEA I)
 ## Singapore, 27 Feb - 3 Mar 2017
+### Workshop Programme
+* [Day 1, 27 Feb] (Day-1-Workshop-Programme)
+* [Day 2, 28 Feb] (Day-2-Workshop-Programme)
+* [Day 3, 01 Mar] (Day-3-Workshop-Programme)
+* [Day 4, 02 Mar] (Day-4-Workshop-Programme)
+* [Day 5, 03 Mar] (Day-5-Workshop-Programme)  
+
 ### Registration
 Participation is **by invitation only** through nominations by Director-Generals of Southeast Asia's National Meteorological Services (NMSs). Once nominations are received the nominees will receive registration instructions through email.
 
