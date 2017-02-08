@@ -24,7 +24,7 @@
   * Using CORA and MSSS against ERAInt temperature reanalysis
   * Notes, Codes
 * **1530 TEA BREAK**
-* **1600** ASMC Presentation (TBC)
+* **1600** ASMC Presentation: Application of S2S to Fire and Haze Monitoring and Hazard Warning for ASEAN
 * **1630** PRACTICAL A4.4: Verification of ECMWF rainfall model data (processing and visualisation) *(Liu Jia)*
   * Using CORA and MSSS against TRMM rainfall data
   * Notes, Codes
