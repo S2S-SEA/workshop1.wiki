@@ -4,9 +4,6 @@
 **A0.2** [Setting shared folder to data](A0.2-Setting-shared-folder-to-data)  
 **A0.3** Configuring access to S2S Database on ECMWF  
 
-### Announcements
-* [This space for the latest instructions/announcements during the workshop]
-
 ### Workshop Programme
 * [Day 1, 27 Feb] (Day-1-Workshop-Programme)
 * [Day 2, 28 Feb] (Day-2-Workshop-Programme)
