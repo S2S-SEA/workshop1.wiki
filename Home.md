@@ -11,6 +11,9 @@
 * [Day 4, 02 Mar] (Day-4-Workshop-Programme)
 * [Day 5, 03 Mar] (Day-5-Workshop-Programme)  
 
+### Announcements
+* [This space for the latest instructions/announcements during the workshop]
+
 ### Registration
 Participation is **by invitation only** through nominations by Director-Generals of Southeast Asia's National Meteorological Services (NMSs). Once nominations are received the nominees will receive registration instructions through email.
 
