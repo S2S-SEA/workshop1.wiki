@@ -12,6 +12,6 @@
 * [Day 5, 03 Mar] (Day-5-Workshop-Programme)
 
 ### Resources
-* Presentations on Google Drive
+* [Presentations on Google Drive] (https://drive.google.com/drive/folders/0B3XJJrxfPbAxWGZVLVRrYXdMRVk?usp=sharing)
 * [Python tutorial basics] (https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box] (https://www.virtualbox.org/)
