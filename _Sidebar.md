@@ -16,3 +16,4 @@
 * Data on Google Drive
 * [Python tutorial basics] (https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box] (https://www.virtualbox.org/)
+* [Preconfigured VM/appliance] (https://drive.google.com/file/d/0B3XJJrxfPbAxM2lyVzJPb3RWeFE/view?usp=sharing)
