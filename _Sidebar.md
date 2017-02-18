@@ -2,7 +2,7 @@
 ### Pre-Workshop  
 **A0.1** [Installing tools for processing S2S data](A0.1-Installing-tools-for-processing-S2S-data)  
 **A0.2** [Setting shared folder to data](A0.2-Setting-shared-folder-to-data)  
-**A0.3** [Configuring access to S2S Database on ECMWF]()  
+**A0.3** [Configuring access to S2S Database on ECMWF](A0.3-Configuring-access-to-S2S-Database)  
 
 ### Workshop Programme
 * [Day 1, 27 Feb] (Day-1-Workshop-Programme)
