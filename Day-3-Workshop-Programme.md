@@ -4,7 +4,7 @@
 
 ##Objectives
 * In-depth on ECMWF S2S Database (accessing, downloading and visualising ECMWF data)
-* Accessing S2S model data from IRI Data Library (accessing, downloading and vidualising ECMWF data)
+* Accessing S2S model data from IRI Data Library (accessing, downloading and visualising ECMWF data)
 
 ##Programme
 ###AM
