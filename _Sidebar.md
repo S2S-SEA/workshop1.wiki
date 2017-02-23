@@ -17,3 +17,6 @@
 * [Python tutorial basics] (https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box] (https://www.virtualbox.org/)
 * [Preconfigured VM/appliance] (https://drive.google.com/file/d/0B3XJJrxfPbAxM2lyVzJPb3RWeFE/view?usp=sharing)
+
+### Post Workshop
+* [End-of-workshop Feedback] (https://docs.google.com/forms/d/e/1FAIpQLSeRHKYB1u14bsrnd8cs2szU1OAEBuDvW4ixYPktcgrkB814Wg/viewform)
