@@ -18,7 +18,7 @@
 
 ***
 ###PM
-* **1400** GUEST LECTURE: **MJO title to-be-confirmed** *(Dr. Koh Tieh Yong, [UniSIM](http://isotope.unisim.edu.sg/stade/tykoh/) & [WGNE MJO Task Force](http://www.wmo.int/pages/prog/arep/wwrp/new/MJO_Task_Force_index.html))*
+* **1400** GUEST LECTURE: On Madden-Julian Oscillation *(Dr. Koh Tieh Yong, [UniSIM](http://isotope.unisim.edu.sg/stade/tykoh/) & [WGNE MJO Task Force](http://www.wmo.int/pages/prog/arep/wwrp/new/MJO_Task_Force_index.html))*
 * **1500** LECTURE A3.3: Accessing and Downloading S2S model data from IRIDL *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWDd5aUdZdDYwZGs/view?usp=sharing) 
 * **1600 TEA BREAK**
