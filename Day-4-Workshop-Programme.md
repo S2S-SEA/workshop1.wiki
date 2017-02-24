@@ -1,6 +1,5 @@
 #Thu, 02 Mar
 ##Verification and applications
->This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
 * Applications of S2S and tailoring of products
