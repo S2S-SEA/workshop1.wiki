@@ -10,7 +10,7 @@
 
 ##Programme
 ###AM
-* **0900** LECTURE A2.1: S2S model initialization and ensemble generation *(Frederic Vitart)*
+* **0900** LECTURE A2.1: Analysis & Reanalysis Datasets - ERAInt *(Frederic Vitart)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNUV1Sm5jQVczZU0/view?usp=sharing) 
 * **1030** PRACTICAL A2.2: Introduction to Python *(Thea Turkington)*
   * Notes, Codes
@@ -20,7 +20,7 @@
 
 ***
 ###PM
-* **1330** LECTURE A2.3: Analysis & Reanalysis Datasets - ERAInt *(Frederic Vitart)*
+* **1330** LECTURE A2.3: S2S model initialization and ensemble generation *(Frederic Vitart)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVlJvTmVkWElEc3c/view?usp=sharing) 
 * **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python *(Thea Turkington)*
   * Notes, Codes 
