@@ -1,6 +1,5 @@
 #Fri, 03 Mar
 ##Discussions, preparation and presentations
->This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
 * Discussions and feedback on S2S-SEA
