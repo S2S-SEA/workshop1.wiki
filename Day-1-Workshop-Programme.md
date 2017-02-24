@@ -35,7 +35,7 @@
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing)  
 * **1500** LECTURE A1.2: Introduction to S2S Project and Database *(Frederic Vitart)*
-  *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxQjlteGpJZGN5RVk/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNXVWX1doSGNNMWc/view?usp=sharing)
+  *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxbDlYV2VTUVRBd2M/view?usp=sharing)
 * **1600 TEA BREAK** (check with participants status of VM setup)
 * **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting *(Raizan Rahmat)*
   * Notes, Codes 
