@@ -27,5 +27,5 @@
 * **1600** ASMC Presentation: Application of S2S to Fire and Haze Monitoring and Hazard Warning for ASEAN
 * **1630** PRACTICAL A4.4: Verification of ECMWF rainfall model data (processing and visualisation) *(Liu Jia)*
   * Using CORA and MSSS against TRMM rainfall data
-  * Notes, Codes
+  * [Notes](https://drive.google.com/open?id=0B7aQuYWNT5YbbmZ3Z0lMVUZIQ0E)
 * **1800** END/QUICK DEBRIEF
