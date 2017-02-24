@@ -1,6 +1,5 @@
 #Tue, 28 Feb
 ## Modelling systems and observation data sources
->This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
 * S2S modelling systems, initialisation and uncertainty
