@@ -28,5 +28,5 @@
 * **1600** LECTURE A2.5: Observation data sources from IRI - TRMM *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVm9LN1JWbmZJU28/view?usp=sharing) 
 * **1700** PRACTICAL A2.6: Download, process, and visualise TRMM in Python *(Liu Jia)*
-  * Notes, Codes
+  * [Notes](https://drive.google.com/open?id=0B7aQuYWNT5YbQ0pJV0dlTldyTW8)
 * **1800** END/QUICK DEBRIEF
