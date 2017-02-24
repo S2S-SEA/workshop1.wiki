@@ -10,8 +10,8 @@
 
 ##Programme
 ###AM
-* **0900** LECTURE A2.1: Analysis & Reanalysis Datasets - ERAInt *(Frederic Vitart)*
-  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNUV1Sm5jQVczZU0/view?usp=sharing) 
+* **0900** LECTURE A2.1: Analysis and Re-Analysis datasets: ERA Interim *(Frederic Vitart)*
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVmFNbXRiSEVwNlE/view?usp=sharing) 
 * **1030** PRACTICAL A2.2: Introduction to Python *(Thea Turkington)*
   * Notes, Codes
 * **1100 TEA BREAK**
