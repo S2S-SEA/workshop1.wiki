@@ -1,6 +1,5 @@
 #Wed, 01 Mar
 ##S2S database
->This is a draft programme. Further refinements will be made progressively towards the workshop.  
 
 ##Objectives
 * In-depth on ECMWF S2S Database (accessing, downloading and visualising ECMWF data)
