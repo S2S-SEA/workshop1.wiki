@@ -27,7 +27,7 @@
 * **1100 TEA BREAK**
 * **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
 * **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops *(Raizan Rahmat)*
-  * [Notes 1](A0.1-Installing-tools-for-processing-S2S-data), [Notes 2](A0.2-Setting-shared-folder-to-data), [Notes 3](A0.3-Configuring-access-to-S2S-Database)  
+  * [Overview](https://drive.google.com/file/d/0B3XJJrxfPbAxNkFqc3RjNmJNdW8/view?usp=sharing), [Notes 1](A0.1-Installing-tools-for-processing-S2S-data), [Notes 2](A0.2-Setting-shared-folder-to-data), [Notes 3](A0.3-Configuring-access-to-S2S-Database)  
 * **1300 LUNCH**
 
 ***
