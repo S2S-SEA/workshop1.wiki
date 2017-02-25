@@ -18,6 +18,7 @@
     * *[Dr. Andrew Robertson](http://iri.columbia.edu/contact/staff-directory/andrew-robertson/)*, International Research Institute for Climate & Society (IRI)
     * *[Dr. Frederic Vitart](https://www.researchgate.net/profile/Frederic_Vitart)*, European Centre for Medium-Range Weather Forecasts 
 * **0930** S2S-SEA Capability Building Programme: Foundation, Activities, and Objectives *(Raizan Rahmat)*
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxaE1BdVNKYXdrNlE/view?usp=sharing)
 * **0945** Photo-taking
 * **1000** Country introductions *(Brunei, Cambodia, Indonesia, Lao PDR, and Malaysia)*
 
