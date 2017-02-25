@@ -38,7 +38,7 @@
   *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxbDlYV2VTUVRBd2M/view?usp=sharing)
 * **1600 TEA BREAK** (check with participants status of VM setup)
 * **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting *(Raizan Rahmat)*
-  * Notes, Codes 
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRHVzM0xFQXZTS0E/view?usp=sharing), [TRMM data for exercise](https://drive.google.com/file/d/0B3XJJrxfPbAxblpBZklYZFJOZFk/view?usp=sharing) 
 * **1730** END/QUICK DEBRIEF
 * **1830** Welcome Dinner
   * Assemble at hotel lobby for bus pick-up
