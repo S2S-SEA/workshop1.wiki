@@ -12,7 +12,7 @@
 ##Programme
 ###AM
 * **0830** Registration (Studio 2, Lobby Level)
-* **0900** Opening ceremony
+* **0900** Opening address
   * Welcome address by Senior Principal Research Scientist (CCRS), *[Dr. Bertrand Timbal] (http://ccrs.weather.gov.sg/our-people/bertrand-timbal/)*
   * Opening Remarks from S2S Prediction Project Co-Chairs:
     * *[Dr. Andrew Robertson](http://iri.columbia.edu/contact/staff-directory/andrew-robertson/)*, International Research Institute for Climate & Society (IRI)
