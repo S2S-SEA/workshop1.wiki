@@ -22,7 +22,7 @@
 * **1330** LECTURE A2.3: S2S model initialization and ensemble generation *(Frederic Vitart)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxY3liTEE1Q05PQXM/view?usp=sharing) 
 * **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python *(Thea Turkington)*
-  * Notes, Codes 
+  * [Notes](https://drive.google.com/open?id=0B6uT7m0RxWyPeldkbEFnTkp6eTQ)
 * **1530 TEA BREAK**
 * **1600** LECTURE A2.5: Observation data sources from IRI - TRMM *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVm9LN1JWbmZJU28/view?usp=sharing) 
