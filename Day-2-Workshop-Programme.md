@@ -12,7 +12,7 @@
 * **0900** LECTURE A2.1: Analysis and Re-Analysis datasets: ERA Interim *(Frederic Vitart)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxVmFNbXRiSEVwNlE/view?usp=sharing) 
 * **1030** PRACTICAL A2.2: Introduction to Python *(Thea Turkington)*
-  * Notes, Codes
+  * [Notes](https://drive.google.com/open?id=0B6uT7m0RxWyPRUtnalMxNWNUek0)
 * **1100 TEA BREAK**
 * **1130** PRACTICAL A2.2: Introduction to Python - continued
 * **1230 LUNCH**
