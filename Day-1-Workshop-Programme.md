@@ -35,7 +35,7 @@
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing)  
 * **1500** LECTURE A1.2: The Sub-seasonal to Seasonal (S2S) Prediction Project - “Bridging the gap between weather and climate” *(Frederic Vitart)*
-  *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxbDlYV2VTUVRBd2M/view?usp=sharing)
+  *  [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxelFxZUpzdUVhUTg/view?usp=sharing)
 * **1600 TEA BREAK** (check with participants status of VM setup)
 * **1630** PRACTICAL A1.3: Basics of NetCDF and Panoply plotting *(Raizan Rahmat)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRHVzM0xFQXZTS0E/view?usp=sharing), [TRMM data for exercise](https://drive.google.com/file/d/0B3XJJrxfPbAxblpBZklYZFJOZFk/view?usp=sharing) 
