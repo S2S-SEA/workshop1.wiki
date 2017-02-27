@@ -25,7 +25,7 @@
 > **Recommended 3-4 slides maximum (10 mins)** per country covering these questions: What are the seasonal/subseasonal prediction services provided at the national level for your respective countries? Who are the key users/what are the sectors requiring seasonal/subseasonal predictions? What are the current methodology/models in providing such seasonal/subseasonal services?
 
 * **1100 TEA BREAK**
-* **1130** Country introductions - continued *(Myanmar, Philippines, Singapore, Thailand, and Vietnam)*
+* **1130** Country introductions - continued *([Myanmar](https://drive.google.com/file/d/0B3XJJrxfPbAxRU9naXZFNENsQnc/view?usp=sharing), [Philippines](https://drive.google.com/file/d/0B3XJJrxfPbAxYkMtOFVwUUd1ZFE/view?usp=sharing), [Singapore](https://drive.google.com/file/d/0B3XJJrxfPbAxeHpsMDV6aWIwQmM/view?usp=sharing), [Thailand](https://drive.google.com/file/d/0B3XJJrxfPbAxUXZQeXFVNWswbEU/view?usp=sharing), and [Vietnam](https://drive.google.com/file/d/0B3XJJrxfPbAxUmhGblJjSlJ4QkE/view?usp=sharing))*
 * **1230** PRACTICAL A0.2 & A0.1: Setting up Linux Virtual Machine on participants’ laptops *(Raizan Rahmat)*
   * [Overview](https://drive.google.com/file/d/0B3XJJrxfPbAxNkFqc3RjNmJNdW8/view?usp=sharing), [Notes 1](A0.1-Installing-tools-for-processing-S2S-data), [Notes 2](A0.2-Setting-shared-folder-to-data), [Notes 3](A0.3-Configuring-access-to-S2S-Database)  
 * **1300 LUNCH**
