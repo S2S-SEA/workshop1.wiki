@@ -19,6 +19,7 @@
 * [Preconfigured VM/appliance] (https://drive.google.com/file/d/0B3XJJrxfPbAxM2lyVzJPb3RWeFE/view?usp=sharing)
   * Warning ~ 4GB
 * [Worksheets for practicals] (https://drive.google.com/file/d/0B3XJJrxfPbAxc0V0aHhQYUNpSHc/view?usp=sharing)
+* [Initial Dates & Weeks in Nov](https://drive.google.com/file/d/0B3XJJrxfPbAxSzJLNk9wc1JrRUk/view?usp=sharing)
 
 ### Post Workshop
 * [End-of-workshop Feedback] (https://docs.google.com/forms/d/e/1FAIpQLSeRHKYB1u14bsrnd8cs2szU1OAEBuDvW4ixYPktcgrkB814Wg/viewform)
