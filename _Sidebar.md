@@ -14,7 +14,7 @@
 ### Resources
 * [Presentations on Google Drive] (https://drive.google.com/drive/folders/0B3XJJrxfPbAxWGZVLVRrYXdMRVk?usp=sharing)
 * Data on Google Drive
-  * ERA-Int Temperature (all yrs and mths)
+  * [ERA-Int Temperature](https://drive.google.com/drive/folders/0B3XJJrxfPbAxZXk4bmdqRTc0UEU?usp=sharing) (all yrs and mths)
   * TRMM Rainfall (all yrs and mths)
 * [Python tutorial basics] (https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box] (https://www.virtualbox.org/)
