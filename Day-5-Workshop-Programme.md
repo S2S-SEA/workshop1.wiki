@@ -11,9 +11,9 @@
 * **0900** Open Q&A and setting directions for future workshops under S2S-SEA *(Raizan Rahmat)*
 * **1000** Preparation time for afternoon's presentations *(all participants)*
   * Suggested groupings (by area proximity):
-    * Grp A: Lao and Myanmar
+    * Grp A: Lao and Thailand
     * Grp B: Vietnam and Cambodia
-    * Grp C: Thailand and Malaysia
+    * Grp C: Myanmar and Malaysia
     * Grp D: Indonesia
     * Grp E: Philippines
     * Grp F: Brunei
