@@ -20,7 +20,7 @@
 ***
 ###PM
 * **1330** LECTURE A2.3: S2S model initialization and ensemble generation *(Frederic Vitart)*
-  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxY3liTEE1Q05PQXM/view?usp=sharing) 
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWFFXWWFkQl94MU0/view?usp=sharing) (updated 28/2, 1530 hrs)
 * **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python *(Thea Turkington)*
   * [Notes](https://drive.google.com/open?id=0B6uT7m0RxWyPanE4bTExNTh2QjA)
 * **1530 TEA BREAK**
