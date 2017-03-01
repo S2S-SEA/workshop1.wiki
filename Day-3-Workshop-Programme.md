@@ -23,5 +23,5 @@
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWDd5aUdZdDYwZGs/view?usp=sharing) 
 * **1600 TEA BREAK**
 * **1630** PRACTICAL A3.4: Download, process and visualise ECMWF Data from IRIDL *(Andrew Robertson)*
-  * Notes, Codes
+  * (Continued from A3.3)
 * **1800** END/QUICK DEBRIEF
