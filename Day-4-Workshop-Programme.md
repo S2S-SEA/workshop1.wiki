@@ -21,7 +21,7 @@
 
 * **1330** PRACTICAL A4.3: Verification of ECMWF temperature model data (processing and visualisation) *(Thea Turkington)*
   * Using CORA and MSSS against ERAInt temperature reanalysis
-  * [Notes](https://drive.google.com/open?id=0B6uT7m0RxWyPNmQyWGFsVGtmcWs)
+  * [Notes](https://drive.google.com/open?id=0B6uT7m0RxWyPN2lqWHBVV1g1SGs)
 * **1530 TEA BREAK**
 * **1600** ASMC Presentation: Application of S2S to Fire and Haze Monitoring and Hazard Warning for ASEAN
 * **1630** PRACTICAL A4.4: Verification of ECMWF rainfall model data (processing and visualisation) *(Liu Jia)*
