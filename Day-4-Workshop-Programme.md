@@ -8,7 +8,7 @@
 ##Programme
 ###AM
 * **0900** LECTURE A4.1: S2S applications, GFCS, and tailoring *(Andrew Robertson)*
-  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRmM5cEdyOXpyeW8/view?usp=sharing)/[Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxSVg2LXNDb0dhbkE/view?usp=sharing)  
+  * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRmM5cEdyOXpyeW8/view?usp=sharing)
 * **1030** LECTURE A4.2: Verification techniques (CORA and MSSS) *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxYWdZQUl0OFl3UEE/view?usp=sharing) 
 * **1100 TEA BREAK**
