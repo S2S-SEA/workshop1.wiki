@@ -25,7 +25,7 @@
 
 ***
 ###PM
-* **1400** Group 15-min presentations *(Groups A-E)* 
+* **1415** Group 15-min presentations *(Groups A-E)* 
 * **1530 TEA BREAK**
 * **1600** Group 15-min presentations *(Groups F-H)*
 * **1700** Feedback & Closing
