@@ -17,16 +17,15 @@
     * Grp D: Indonesia
     * Grp E: Philippines
     * Grp F: Brunei
-    * Grp G: Singapore Group 1
-    * Grp H: Singapore Group 2
+    * Grp G: Singapore
 * **1100 TEA BREAK**
 * **1130** Preparation time for afternoon's presentations *(all participants)*
 * **1300 LUNCH**
 
 ***
 ###PM
-* **1415** Group 15-min presentations *(Groups A-E)* 
+* **1415** Group 15-min presentations *(Groups A-D)* 
 * **1530 TEA BREAK**
-* **1600** Group 15-min presentations *(Groups F-H)*
+* **1600** Group 15-min presentations *(Groups E-G)*
 * **1700** Feedback & Closing
 * **1730** END
