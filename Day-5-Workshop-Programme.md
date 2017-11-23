@@ -1,13 +1,13 @@
-#Fri, 03 Mar
-##Discussions, preparation and presentations
+# Fri, 03 Mar
+## Discussions, preparation and presentations
 
-##Objectives
+## Objectives
 * Discussions and feedback on S2S-SEA
 * Presentations by groups on their selected month(s)
 * Technical discussions and wrap-up
 
-##Programme
-###AM
+## Programme
+### AM
 * **0900** Open Q&A and setting directions for future workshops under S2S-SEA *(Raizan Rahmat)*
 * **1000** Preparation time for afternoon's presentations *(all participants)*
   * Suggested groupings (by area proximity):
@@ -23,7 +23,7 @@
 * **1300 LUNCH**
 
 ***
-###PM
+### PM
 * **1415** Group 15-min presentations *(Groups A-D)* 
 * **1530 TEA BREAK**
 * **1600** Group 15-min presentations *(Groups E-G)*
