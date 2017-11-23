@@ -1,7 +1,7 @@
-#Mon, 27 Feb
-##Introduction and setup
+# Mon, 27 Feb
+## Introduction and setup
 
-##Objectives
+## Objectives
 * Get to know each other
 * Objectives of S2S-SEA
 * Introduction to subseasonal predictions and predictability
@@ -9,8 +9,8 @@
 * Setup of participants' laptop
 * NetCDF & Panoply basics
 
-##Programme
-###AM
+## Programme
+### AM
 * **0830** Registration (Studio 2, Lobby Level)
 * **0900** Opening address
   * Welcome address by Senior Principal Research Scientist (CCRS), *[Dr. Bertrand Timbal] (http://ccrs.weather.gov.sg/our-people/bertrand-timbal/)*
@@ -31,7 +31,7 @@
 * **1300 LUNCH**
 
 ***
-###PM
+### PM
 * **1400** LECTURE A1.1: Introduction to Subseasonal Predictions and Predictability *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNzZ4NHFOZTBseUk/view?usp=sharing)  
 * **1500** LECTURE A1.2: The Sub-seasonal to Seasonal (S2S) Prediction Project - “Bridging the gap between weather and climate” *(Frederic Vitart)*
