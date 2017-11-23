@@ -1,14 +1,14 @@
-#Tue, 28 Feb
+# Tue, 28 Feb
 ## Modelling systems and observation data sources
 
-##Objectives
+## Objectives
 * S2S modelling systems, initialisation and uncertainty
 * Introduction to ensemble prediction systems
 * Observations data sources - potential uses and limitations
 * Python basics (array processing and plotting tools)
 
-##Programme
-###AM
+## Programme
+### AM
 * **0900** LECTURE A2.1: Analysis and Re-Analysis datasets: ERA Interim *(Frederic Vitart)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxNk44YWF0OUFLM2s/view?usp=sharing) (updated 28 Feb, 0850 hrs)
 * **1030** PRACTICAL A2.2: Introduction to Python *(Thea Turkington)*
@@ -18,7 +18,7 @@
 * **1230 LUNCH**
 
 ***
-###PM
+### PM
 * **1330** LECTURE A2.3: S2S model initialization and ensemble generation *(Frederic Vitart)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxWFFXWWFkQl94MU0/view?usp=sharing) (updated 28 Feb, 1530 hrs)
 * **1430** PRACTICAL A2.4: Download, process, and visualise ERAInt (temperature) in Python *(Thea Turkington)*
