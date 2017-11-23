@@ -12,16 +12,16 @@
 * [Day 5, 03 Mar] (Day-5-Workshop-Programme)
 
 ### Resources
-* [Presentations on Google Drive] (https://drive.google.com/drive/folders/0B3XJJrxfPbAxWGZVLVRrYXdMRVk?usp=sharing)
+* [Presentations on Google Drive](https://drive.google.com/drive/folders/0B3XJJrxfPbAxWGZVLVRrYXdMRVk?usp=sharing)
 * Data on Google Drive
-* [Python tutorial basics] (https://www.codecademy.com/learn/python)
-* [Oracle VM Virtual box] (https://www.virtualbox.org/)
-* [Preconfigured VM/appliance] (https://drive.google.com/file/d/0B3XJJrxfPbAxM2lyVzJPb3RWeFE/view?usp=sharing)
+* [Python tutorial basics](https://www.codecademy.com/learn/python)
+* [Oracle VM Virtual box](https://www.virtualbox.org/)
+* [Preconfigured VM/appliance](https://drive.google.com/file/d/0B3XJJrxfPbAxM2lyVzJPb3RWeFE/view?usp=sharing)
   * Warning ~ 4GB
-* [Worksheets for practicals] (https://drive.google.com/file/d/0B3XJJrxfPbAxc0V0aHhQYUNpSHc/view?usp=sharing)
+* [Worksheets for practicals](https://drive.google.com/file/d/0B3XJJrxfPbAxc0V0aHhQYUNpSHc/view?usp=sharing)
 * [Initial Dates & Weeks in Nov](https://drive.google.com/file/d/0B3XJJrxfPbAxSzJLNk9wc1JrRUk/view?usp=sharing)
 * [Initial Dates & Weeks ALL Months](https://drive.google.com/file/d/0B3XJJrxfPbAxMWI0NzNBWV9qeW8/view?usp=sharing)
 * [Guidelines for presentation](https://drive.google.com/file/d/0B3XJJrxfPbAxcy01SzZUcEs1a3M/view?usp=sharing)
 
 ### Post Workshop
-* [End-of-workshop Feedback] (https://docs.google.com/forms/d/e/1FAIpQLSeRHKYB1u14bsrnd8cs2szU1OAEBuDvW4ixYPktcgrkB814Wg/viewform)
+* [End-of-workshop Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeRHKYB1u14bsrnd8cs2szU1OAEBuDvW4ixYPktcgrkB814Wg/viewform)
