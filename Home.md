@@ -18,4 +18,4 @@
 Participation is **by invitation only** through nominations by Director-Generals of Southeast Asia's National Meteorological Services (NMSs). Once nominations are received the nominees will receive registration instructions through email.
 
 ### Contact Person
-Send your enquiries to Mr. Raizan Rahmat [raizan_rahmat@nea.gov.sg](mailto: raizan_rahmat@nea.gov.sg), Dr. Thea Turkington [thea_turkington@nea.gov.sg](mailto: thea_turkington@nea.gov.sg), or Ms. Liu Jia [liu_jia@nea.gov.sg](mailto:liu_jia@nea.gov.sg).
+Send your enquiries to Mr. Raizan Rahmat [raizan_rahmat@nea.gov.sg], Dr. Thea Turkington [thea_turkington@nea.gov.sg], or Ms. Liu Jia [liu_jia@nea.gov.sg].
