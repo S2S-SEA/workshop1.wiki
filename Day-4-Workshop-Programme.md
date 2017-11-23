@@ -1,12 +1,12 @@
-#Thu, 02 Mar
-##Verification and applications
+# Thu, 02 Mar
+## Verification and applications
 
-##Objectives
+## Objectives
 * Applications of S2S and tailoring of products
 * Purpose of verification and verification techniques (more emphasis on deterministic verification scores)
 
-##Programme
-###AM
+## Programme
+### AM
 * **0900** LECTURE A4.1: S2S applications, GFCS, and tailoring *(Andrew Robertson)*
   * [Notes](https://drive.google.com/file/d/0B3XJJrxfPbAxRmM5cEdyOXpyeW8/view?usp=sharing)
 * **1030** LECTURE A4.2: Verification techniques (CORA and MSSS) *(Andrew Robertson)*
@@ -16,7 +16,7 @@
 * **1230 LUNCH**
 
 ***
-###PM
+### PM
 > * For the afternoon's practicals, verification examples will be given for a particular month (November), participants will choose other months for presentation on Friday.
 
 * **1330** PRACTICAL A4.3: Verification of ECMWF temperature model data (processing and visualisation) *(Thea Turkington)*
