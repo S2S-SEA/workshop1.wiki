@@ -16,7 +16,7 @@
 * Data on Google Drive
 * [Python tutorial basics](https://www.codecademy.com/learn/python)
 * [Oracle VM Virtual box](https://www.virtualbox.org/)
-* [Preconfigured VM/appliance](https://drive.google.com/file/d/0B3XJJrxfPbAxM2lyVzJPb3RWeFE/view?usp=sharing)
+* [Preconfigured VM/appliance](https://drive.google.com/file/d/1sBFmkErjovKcS751UV0jd4A0yji_rmff/view?usp=sharing)
   * Warning ~ 4GB
 * [Worksheets for practicals](https://drive.google.com/file/d/0B3XJJrxfPbAxc0V0aHhQYUNpSHc/view?usp=sharing)
 * [Initial Dates & Weeks in Nov](https://drive.google.com/file/d/0B3XJJrxfPbAxSzJLNk9wc1JrRUk/view?usp=sharing)
